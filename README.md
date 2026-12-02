@@ -33,6 +33,18 @@ $env:JAVA_HOME='C:\Program Files\Java\jdk-21.0.11'
 El reporte de cobertura queda en `target/site/jacoco/index.html`.
 Los reportes Surefire quedan en `target/surefire-reports/`.
 
+## Analisis con SonarQube
+
+Con SonarQube ejecutandose en `http://localhost:9000`, lanzar el analisis desde
+PowerShell usando el Maven Wrapper:
+
+```powershell
+.\mvnw.cmd verify sonar:sonar
+```
+
+Si el servidor requiere autenticacion, definir `SONAR_TOKEN` antes de ejecutar
+el comando.
+
 ## Endpoints principales
 
 | Metodo | Ruta | Proposito |
